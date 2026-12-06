@@ -56,3 +56,11 @@ Random matchmaking places players into an open public random room. The room host
 - If the timer expires without a guess, the server automatically reveals every character; the Police receives 0 and the Kallan receives 250 points.
 - After each round's result, there is a 10-second break. The next round begins automatically unless the match has finished.
 - The 20-second guess timer and 10-second break are controlled by the server, not just by a browser countdown.
+
+
+## Creator support and expanded character gallery
+- The top-bar Chai fund button opens an optional contribution modal.
+- The supplied Google Pay QR is served as `public/images/upi-qr.jpeg`; it decodes to UPI ID `pabhijith246@oksbi` and payee `Abhijith P`.
+- Contributions are optional and are not required to create or join games.
+- Players enter a display name only. There are no accounts, passwords, or logins. Private room joining still requires the room code plus the player's name; random matchmaking requires only the name.
+- The homepage shows the four illustrated core characters and emoji tiles for the eight additional hierarchy roles: Minister, Commander, Inspector, Guard, Merchant, Village Head, Soldier, and Villager.
