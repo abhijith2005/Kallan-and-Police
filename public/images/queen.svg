@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 640">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#5b243b"/><stop offset=".52" stop-color="#24101b"/><stop offset="1" stop-color="#10090d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ffe7b4" stop-opacity=".6"/><stop offset="1" stop-color="#d98b62" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff2b6"/><stop offset=".28" stop-color="#e8b94e"/><stop offset=".65" stop-color="#a66b22"/><stop offset="1" stop-color="#f7d98a"/></linearGradient>
+ <linearGradient id="sari" x2="1" y2="1"><stop stop-color="#c72b58"/><stop offset=".48" stop-color="#771638"/><stop offset="1" stop-color="#35101f"/></linearGradient>
+ <radialGradient id="skin"><stop stop-color="#e4b18d"/><stop offset="1" stop-color="#a56549"/></radialGradient>
+</defs>
+<rect width="512" height="640" rx="32" fill="url(#bg)"/><circle cx="256" cy="210" r="220" fill="url(#halo)"/>
+<!-- ornate royal arch -->
+<path d="M48 640V190Q48 46 256 20Q464 46 464 190V640Z" fill="#351725" stroke="url(#gold)" stroke-width="15"/>
+<path d="M79 640V190Q79 78 256 54Q433 78 433 190V640" fill="none" stroke="#d9aa58" stroke-width="7"/>
+<path d="M105 640V200Q105 107 256 88Q407 107 407 200V640" fill="#5b2038" stroke="#8f552f" stroke-width="5"/>
+<g fill="url(#gold)"><circle cx="256" cy="68" r="23"/><path d="M256 25l13 28h-26z"/></g>
+<!-- luxurious silk drape -->
+<path d="M38 640Q55 400 135 365Q194 337 256 337Q318 337 377 365Q457 400 474 640Z" fill="url(#sari)" stroke="url(#gold)" stroke-width="8"/>
+<path d="M93 399Q256 515 419 399L448 640H64Z" fill="none" stroke="#e8b85c" stroke-width="9"/>
+<path d="M95 420Q256 545 417 420" fill="none" stroke="#ffdf91" stroke-width="5"/>
+<path d="M125 445Q256 552 387 445" fill="none" stroke="#e5b45b" stroke-width="4"/>
+<!-- hair -->
+<path d="M145 205Q130 88 256 80Q382 88 367 205L380 333Q347 390 256 388Q165 390 132 333Z" fill="#1b1015"/>
+<!-- face -->
+<path d="M174 190Q172 112 256 108Q340 112 338 190L325 293Q309 356 256 364Q203 356 187 293Z" fill="url(#skin)" stroke="#75422e" stroke-width="5"/>
+<path d="M172 203Q153 102 222 79Q300 44 350 116Q372 153 340 211Q324 151 280 142Q226 165 172 203Z" fill="#201117"/>
+<path d="M195 216Q216 205 236 216M276 216Q296 205 317 216" fill="none" stroke="#3c211b" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="216" cy="231" rx="7" ry="9" fill="#21140f"/><ellipse cx="296" cy="231" rx="7" ry="9" fill="#21140f"/>
+<path d="M256 234L247 267Q256 274 265 267" fill="none" stroke="#8c503a" stroke-width="5"/>
+<path d="M228 300Q256 319 284 300" fill="none" stroke="#8a3e43" stroke-width="5" stroke-linecap="round"/>
+<!-- crown -->
+<path d="M145 153L126 64 184 95 219 24 256 81 293 24 328 95 386 64 367 153Z" fill="url(#gold)" stroke="#714515" stroke-width="8"/>
+<path d="M153 143H359L344 174H168Z" fill="#b77c2b" stroke="#ffedab" stroke-width="5"/>
+<g fill="#9c214b" stroke="#ffdf9b" stroke-width="4"><circle cx="256" cy="89" r="18"/><circle cx="184" cy="112" r="12"/><circle cx="328" cy="112" r="12"/></g>
+<!-- royal earrings -->
+<g fill="url(#gold)" stroke="#704518" stroke-width="5"><path d="M175 255Q147 281 175 315Q202 283 175 255Z"/><path d="M337 255Q310 281 337 315Q365 283 337 255Z"/></g>
+<g fill="#a81d4c"><circle cx="175" cy="292" r="8"/><circle cx="337" cy="292" r="8"/></g>
+<!-- necklaces -->
+<path d="M164 370Q256 493 348 370" fill="none" stroke="url(#gold)" stroke-width="18"/>
+<path d="M183 384Q256 481 329 384" fill="none" stroke="#fff0b5" stroke-width="5"/>
+<path d="M220 443L256 412 292 443 256 485Z" fill="url(#gold)" stroke="#704313" stroke-width="6"/>
+<path d="M256 426L276 449 256 473 236 449Z" fill="#a51f4b" stroke="#ffe59a" stroke-width="5"/>
+<!-- hair ornament and forehead jewel -->
+<path d="M256 151V187" stroke="url(#gold)" stroke-width="8"/><circle cx="256" cy="191" r="12" fill="#a31d4a" stroke="#ffe8a1" stroke-width="5"/>
+<!-- armlets -->
+<g fill="none" stroke="url(#gold)" stroke-width="11"><path d="M91 433Q112 458 138 465"/><path d="M421 433Q400 458 374 465"/></g>
+<rect x="10" y="10" width="492" height="620" rx="28" fill="none" stroke="#f3ce75" stroke-width="5"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 640">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#69421d"/><stop offset=".52" stop-color="#26130f"/><stop offset="1" stop-color="#100b0a"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#ffe7a0" stop-opacity=".6"/><stop offset="1" stop-color="#e6a83c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0a8"/><stop offset=".28" stop-color="#e7b64d"/><stop offset=".62" stop-color="#a66a1e"/><stop offset="1" stop-color="#f5d77e"/></linearGradient>
+ <linearGradient id="robe" x2="1" y2="1"><stop stop-color="#9e172b"/><stop offset=".48" stop-color="#5c0d20"/><stop offset="1" stop-color="#250d15"/></linearGradient>
+ <radialGradient id="skin"><stop stop-color="#dca47c"/><stop offset="1" stop-color="#945436"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="512" height="640" rx="32" fill="url(#bg)"/>
+<circle cx="256" cy="210" r="220" fill="url(#halo)"/>
+<!-- throne -->
+<path d="M55 640V180Q55 70 160 58L256 20 352 58Q457 70 457 180V640Z" fill="#391b13" stroke="url(#gold)" stroke-width="15"/>
+<path d="M83 640V190Q83 100 170 91L256 57 342 91Q429 100 429 190V640" fill="none" stroke="#d7a84d" stroke-width="7"/>
+<path d="M105 640V205Q105 128 180 120L256 91 332 120Q407 128 407 205V640" fill="#5a261b" stroke="#8e5b29" stroke-width="5"/>
+<g fill="url(#gold)" stroke="#6d4218" stroke-width="3"><circle cx="256" cy="69" r="24"/><path d="M256 24l14 28h-28zM130 122l14 22h-28zM382 122l14 22h-28z"/></g>
+<ellipse cx="256" cy="595" rx="210" ry="40" fill="#000" opacity=".4" filter="url(#shadow)"/>
+<!-- robe and shoulders -->
+<path d="M65 640Q77 420 155 366Q206 334 256 334Q306 334 357 366Q435 420 447 640Z" fill="url(#robe)" stroke="url(#gold)" stroke-width="8"/>
+<path d="M128 395Q256 475 384 395L425 640H87Z" fill="none" stroke="#d8a647" stroke-width="8"/>
+<path d="M256 363L209 640M256 363L303 640" stroke="#e6bd65" stroke-width="7"/>
+<!-- face -->
+<path d="M168 193Q164 103 256 102Q348 103 344 193L329 291Q310 356 256 366Q202 356 183 291Z" fill="url(#skin)" stroke="#6d3b27" stroke-width="5"/>
+<path d="M169 199Q140 109 213 89Q267 48 328 91Q376 125 343 205Q327 155 290 148Q236 173 169 199Z" fill="#1b1110"/>
+<path d="M188 214Q214 201 235 215M277 215Q299 201 324 214" fill="none" stroke="#3a2118" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="215" cy="229" rx="8" ry="10" fill="#21140f"/><ellipse cx="299" cy="229" rx="8" ry="10" fill="#21140f"/>
+<path d="M256 230L244 270Q256 280 268 270" fill="none" stroke="#75442d" stroke-width="7" stroke-linecap="round"/>
+<path d="M192 283Q256 327 320 283Q310 365 256 371Q202 365 192 283Z" fill="#25130f"/>
+<path d="M198 288Q256 314 314 288" stroke="#a56b43" stroke-width="8" fill="none"/>
+<!-- royal crown -->
+<path d="M145 150L125 62 187 93 222 24 256 83 290 24 325 93 387 62 367 150Z" fill="url(#gold)" stroke="#744514" stroke-width="8"/>
+<path d="M153 139H359L345 170H167Z" fill="#b47b2c" stroke="#ffe6a0" stroke-width="5"/>
+<g fill="#8d1834" stroke="#ffdf85" stroke-width="4"><circle cx="256" cy="89" r="18"/><circle cx="185" cy="112" r="12"/><circle cx="327" cy="112" r="12"/></g>
+<g fill="#fff0b5"><circle cx="256" cy="89" r="6"/><circle cx="185" cy="112" r="4"/><circle cx="327" cy="112" r="4"/></g>
+<!-- necklaces, chest jewels -->
+<path d="M165 379Q256 500 347 379" fill="none" stroke="url(#gold)" stroke-width="18"/>
+<path d="M183 393Q256 487 329 393" fill="none" stroke="#fff0a8" stroke-width="5"/>
+<path d="M220 444L256 414 292 444 256 486Z" fill="url(#gold)" stroke="#704313" stroke-width="6"/>
+<path d="M256 427L276 450 256 473 236 450Z" fill="#8f1634" stroke="#ffe59a" stroke-width="5"/>
+<!-- shoulder jewels -->
+<g fill="url(#gold)" stroke="#724717" stroke-width="5"><circle cx="124" cy="409" r="23"/><circle cx="388" cy="409" r="23"/><circle cx="107" cy="474" r="12"/><circle cx="405" cy="474" r="12"/></g>
+<rect x="10" y="10" width="492" height="620" rx="28" fill="none" stroke="#f3ce75" stroke-width="5"/>
+</svg>
