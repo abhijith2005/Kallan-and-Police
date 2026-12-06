@@ -27,18 +27,18 @@ const MIN_PLAYERS = 3;
 // More players add progressively lower-ranked village/court roles.
 // Scores for non-Police/Kallan roles are defaults and can be edited here.
 const ROLE_POOL = [
-  { id: "king", name: "King", emoji: "👑", points: 1000, rank: 1 },
-  { id: "queen", name: "Queen", emoji: "👸", points: 750, rank: 2 },
-  { id: "minister", name: "Minister", emoji: "📜", points: 500, rank: 3 },
-  { id: "police", name: "Police", emoji: "👮", points: 250, rank: 4 },
-  { id: "kallan", name: "Kallan", emoji: "🦹", points: 0, rank: 5 },
-  { id: "commander", name: "Commander", emoji: "🛡️", points: 200, rank: 6 },
-  { id: "inspector", name: "Inspector", emoji: "🔎", points: 175, rank: 7 },
-  { id: "guard", name: "Guard", emoji: "⚔️", points: 150, rank: 8 },
-  { id: "merchant", name: "Merchant", emoji: "🪙", points: 125, rank: 9 },
-  { id: "village_head", name: "Village Head", emoji: "🏡", points: 100, rank: 10 },
-  { id: "soldier", name: "Soldier", emoji: "🥁", points: 75, rank: 11 },
-  { id: "villager", name: "Villager", emoji: "🌾", points: 50, rank: 12 }
+  { id: "king", name: "King", emoji: "ð", points: 1000, rank: 1 },
+  { id: "queen", name: "Queen", emoji: "ð¸", points: 750, rank: 2 },
+  { id: "minister", name: "Minister", emoji: "ð", points: 500, rank: 3 },
+  { id: "police", name: "Police", emoji: "ð®", points: 250, rank: 4 },
+  { id: "kallan", name: "Kallan", emoji: "ð¦¹", points: 0, rank: 5 },
+  { id: "commander", name: "Commander", emoji: "ð¡ï¸", points: 200, rank: 6 },
+  { id: "inspector", name: "Inspector", emoji: "ð", points: 175, rank: 7 },
+  { id: "guard", name: "Guard", emoji: "âï¸", points: 150, rank: 8 },
+  { id: "merchant", name: "Merchant", emoji: "ðª", points: 125, rank: 9 },
+  { id: "village_head", name: "Village Head", emoji: "ð¡", points: 100, rank: 10 },
+  { id: "soldier", name: "Soldier", emoji: "ð¥", points: 75, rank: 11 },
+  { id: "villager", name: "Villager", emoji: "ð¾", points: 50, rank: 12 }
 ];
 
 function code() {
@@ -117,7 +117,7 @@ function leaveRoom(socket, reason = "left") {
 }
 function startRound(room) {
   if (room.breakTimer) { clearTimeout(room.breakTimer); room.breakTimer = null; }
-  if (room.players.size < MIN_PLAYERS || room.players.size > MAX_PLAYERS) return { ok: false, error: "A game needs 3–12 players." };
+  if (room.players.size < MIN_PLAYERS || room.players.size > MAX_PLAYERS) return { ok: false, error: "A game needs 3â12 players." };
   const players = [...room.players.values()];
   let roles;
   if (players.length === 3) roles = ROLE_POOL.filter(r => ["king", "police", "kallan"].includes(r.id));
